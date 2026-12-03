@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AssemblyName>CDQ.Core</AssemblyName>
+    <RootNamespace>Cdq.Core</RootNamespace>
+    <Description>CDQ - Calcul Des Quantites - domain library (no AutoCAD dependency).</Description>
+  </PropertyGroup>
+</Project>
