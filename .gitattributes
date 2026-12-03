@@ -1,5 +1,5 @@
 * text=auto
-*.sln text eol=crlf
+*.sln text eol=lf
 *.cs text eol=lf
 *.md text eol=lf
 *.xml text eol=lf
